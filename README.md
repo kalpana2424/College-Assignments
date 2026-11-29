@@ -13,5 +13,3 @@ This repository contains my Data Science assignments and related documents.
 ## Submitted By
 Kalpana Chaudhary
 
-## Submitted By
-Kalpana Chaudhary
